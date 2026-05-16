@@ -43,12 +43,15 @@ Microscopy remains a cornerstone of diagnostic medicine, allowing direct visuali
 ---
 
 ## 🧬 Immunology & Serology
-![Immunology & Serology Testing]( [[9F742443-6C92-4C44-BF58-8F5A7C53B6F1](https://www.bing.com/images/immunology.png)
+![Immunology & Serology Testing](images/immunology_serology.png)
 
----
+**Background:**  
+Immunology and serology tests detect antibodies, antigens, and immune markers, supporting infection diagnosis and immune monitoring.  
 
-✨ **Tip:**  
-- Replace the placeholder links (`copilot.microsoft.com/...`) with your own uploaded images in the repository (e.g., `/images/hematology.png`).  
-- Use relative paths for repo-hosted images:  
-  ```markdown
-  ![Hematology](images/hematology.png)
+**Test Portfolio:**  
+- Hepatitis Panel (HBsAg, Anti-HBs, Anti-HCV, Anti-HAV)  
+- HIV Screening & Confirmatory Tests  
+- Syphilis Serology (VDRL, TPHA)  
+- Dengue, Typhoid, and other infectious disease serology  
+- Autoimmune Markers (ANA, RF, CRP)  
+- TORCH Panel (Toxoplasmosis, Rubella, CMV, HSV)
