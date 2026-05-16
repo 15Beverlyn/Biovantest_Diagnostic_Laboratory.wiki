@@ -13,3 +13,5 @@ Detection of crystals, cast, and cells for renal and urinary track evaluation
 Identification of parasites, ova, and cyst for gastrointestinal infections.
 
 *Fecalysis (F/A)
+
+*Kato-katz method
