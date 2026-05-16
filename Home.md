@@ -4,6 +4,7 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 
 “ **_Precision You Can Trust & Your Partner in Reliable Diagnostics_** ”
 
-_Here Our Services_
+### Here Are Our Services
 
 [HEMATOLOGY TEST](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/HEMATOLOGY-TEST)
+[BIOCHEMISTRY](
