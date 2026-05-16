@@ -13,6 +13,6 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 
 [BIOCHEMISTRY](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/BIOCHEMISTRY-TEST/_edit)
 
-[MICROSCOPY TEST](url)
+[MICROSCOPY TEST](https://github.com/15Beverlyn/Biovantest_Diagnostic_Laboratory/wiki/MICROSCOPY-TEST)
 
 [IMMUNOLOGY & SEROLOGY TEST](url)
