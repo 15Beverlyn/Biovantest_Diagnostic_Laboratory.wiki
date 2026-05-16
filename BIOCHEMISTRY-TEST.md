@@ -22,9 +22,27 @@ For metabolic and cardiovascular health assessment.
 To monitor organ performance and detect early dysfunction.
 
 *SGPT/ALT (Alanine Aminotransferase)
+*SGOT/AST (Aspartate Aminotransferase)
+*Alkaline Phosphatase
+*Gamma GT (GGT)
+*Total & Direct Bilirubin
+*Albumin
+*Globulin
+*Total Protein
+
+*Blood Urea Nitrogen (BUN)
+*Serum Creatinine
 
 **Electrolyte and Enzyme Analysis:** 
 For evaluating fluid balance and cellular activity.
+
+**Electrolytes**
+*Sodium
+*Potassium
+*Chloride
+*Bicarbonate 
+
+**Enzyme & Cardiac Markers**
 
 **Protein and Hormone Assays:** 
 To identify endocrine and nutritional disorders.
