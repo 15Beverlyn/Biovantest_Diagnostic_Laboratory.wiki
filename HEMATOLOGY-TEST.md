@@ -3,3 +3,5 @@ At Biovantest Diagnostic Laboratory, we are committed to delivering accurate, ti
 **Our hematology test portfolio includes:**
 
 1. **COMPLETE BLOOD COUNT (CBC)**
+
+     Essential for evaluating overall health and detecting a wide range of conditions.
