@@ -8,6 +8,8 @@ Our biochemistry tests provide vital insights into **organ function, metabolic b
 
   For metabolic and cardiovascular health assessment.
 
-• Liver and Kidney Function Tests: To monitor organ performance and detect early dysfunction.
+**Liver and Kidney Function Tests:** 
+
+To monitor organ performance and detect early dysfunction.
 • Electrolyte and Enzyme Analysis: For evaluating fluid balance and cellular activity.
 • Protein and Hormone Assays: To identify endocrine and nutritional disorders.
