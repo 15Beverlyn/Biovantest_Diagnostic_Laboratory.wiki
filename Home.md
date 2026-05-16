@@ -11,4 +11,4 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 
 [HEMATOLOGY TEST](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/HEMATOLOGY-TEST)
 
-[BIOCHEMISTRY](url)
+[BIOCHEMISTRY](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/BIOCHEMISTRY-TEST/_edit)
