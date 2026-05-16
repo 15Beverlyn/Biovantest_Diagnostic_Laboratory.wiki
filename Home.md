@@ -6,4 +6,4 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 
 _Here Our Services_
 
-[HEMATOLOGY TEST](url)
+[HEMATOLOGY TEST](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/HEMATOLOGY-TEST)
