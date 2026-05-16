@@ -11,8 +11,17 @@ For metabolic and cardiovascular health assessment.
 * Random Blood Sugar (RBS)
 * Hemoglobin A1c (HbA1c)
 
+*Total Cholesterol
+*HDL
+*LDL
+*VLDL
+*Triglycerides
+*Uric Acid
+
 **Liver and Kidney Function Tests:** 
 To monitor organ performance and detect early dysfunction.
+
+*SGPT/ALT (Alanine Aminotransferase)
 
 **Electrolyte and Enzyme Analysis:** 
 For evaluating fluid balance and cellular activity.
