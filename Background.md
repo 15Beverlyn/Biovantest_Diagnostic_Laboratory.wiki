@@ -43,7 +43,7 @@ Microscopy remains a cornerstone of diagnostic medicine, allowing direct visuali
 ---
 
 ## 🧬 Immunology & Serology
-![Immunology & Serology Testing]( [[9F742443-6C92-4C44-BF58-8F5A7C53B6F1](https://www.bing.com/images/immunology)
+![Immunology & Serology Testing]( [[9F742443-6C92-4C44-BF58-8F5A7C53B6F1](https://www.bing.com/images/immunology.png)
 
 ---
 
