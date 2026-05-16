@@ -5,3 +5,9 @@ At Biovantest Diagnostic Laboratory, we are committed to delivering accurate, ti
 1. **COMPLETE BLOOD COUNT (CBC)**
 
      Essential for evaluating overall health and detecting a wide range of conditions.
+
+2. **DIFFERENTIAL WHITE CELL COUNT:**
+
+     Provides insights into immune status and infection response.
+
+3. **HEMOGLOBIN & HEMATOCRIT ANALYSIS:**
