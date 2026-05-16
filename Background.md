@@ -43,7 +43,7 @@ Microscopy remains a cornerstone of diagnostic medicine, allowing direct visuali
 ---
 
 ## 🧬 Immunology & Serology
-![Immunology & Serology Testing]( [9F742443-6C92-4C44-BF58-8F5A7C53B6F1](https://www.freepik.com/premium-photo/enzyme-linked-immunosorbent-assay-elisa-plate-immunology-serology-testing-method-medical-lab_31727250.htm?citationMarker=9F742443-6C92-4C44-BF58-8F5A7C53B6F1&citationId=682A9368-1F92-403C-972A-7C3D93470788&citationTitle=freepik.com&citationFullTitle=freepik.com&chatItemId=DePDdZpwKDjkbt57NBmXv)
+![Immunology & Serology Testing]( [[9F742443-6C92-4C44-BF58-8F5A7C53B6F1](https://www.bing.com/images/search?view=detailV2&ccid=2Pdlc14%2B&id=D35DFD7D5670949797CBF93B4DB7C4F0B7B096BF&thid=OIP.2Pdlc14-BdLzfuxYpL_5pgHaFM&mediaurl=https%3A%2F%2Frifah.pk%2Fwp-content%2Fuploads%2F2021%2F01%2FImmunology_50.jpg&exph=1084&expw=1547&q=immunology+and+serology+image&form=IRPRST&ck=0FD91EF7D67D28AFE1B6BA4F9CBEC134&selectedindex=22&itb=0&vt=1&sim=11)](https://www.freepik.com/premium-photo/enzyme-linked-immunosorbent-assay-elisa-plate-immunology-serology-testing-method-medical-lab_31727250.htm?citationMarker=9F742443-6C92-4C44-BF58-8F5A7C53B6F1&citationId=682A9368-1F92-403C-972A-7C3D93470788&citationTitle=freepik.com&citationFullTitle=freepik.com&chatItemId=DePDdZpwKDjkbt57NBmXv)
 
 
 ---
