@@ -5,3 +5,5 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 “ **_Precision You Can Trust & Your Partner in Reliable Diagnostics_** ”
 
 _Here Our Services_
+
+[HEMATOLOGY TEST](url)
