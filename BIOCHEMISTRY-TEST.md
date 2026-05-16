@@ -5,11 +5,17 @@ Our biochemistry tests provide vital insights into **organ function, metabolic b
 ### 🧪 Our Biochemistry Test Portfolio Includes:
 
 **Blood Glucose and Lipid Profile:**
+For metabolic and cardiovascular health assessment.
 
-  For metabolic and cardiovascular health assessment.
+* Fasting Blood Sugar (FBS)
+* Random Blood Sugar (RBS)
+* Hemoglobin A1c (HbA1c)
 
 **Liver and Kidney Function Tests:** 
-
 To monitor organ performance and detect early dysfunction.
-• Electrolyte and Enzyme Analysis: For evaluating fluid balance and cellular activity.
-• Protein and Hormone Assays: To identify endocrine and nutritional disorders.
+
+**Electrolyte and Enzyme Analysis:** 
+For evaluating fluid balance and cellular activity.
+
+**Protein and Hormone Assays:** 
+To identify endocrine and nutritional disorders.
