@@ -1,3 +1,6 @@
+![Red Blood Cells Background](path/to/your/image.png)
+
+
 # **Welcome to the Biovantest Diagnostic Laboratory**
 
 Your Health is our leading priority. Our diagnostic laboratory, we combine advanced technology with professional expertise to provide fast accurate, precise and reliable test. From our routine blood test to specialized investigation in Hematology, Biochemistry, Immunology & Serology, we ensure every delivered with care and precise.
@@ -7,4 +10,5 @@ Your Health is our leading priority. Our diagnostic laboratory, we combine advan
 ### Here Are Our Services
 
 [HEMATOLOGY TEST](https://github.com/15Beverlyn/PrimeCareLaboratory/wiki/HEMATOLOGY-TEST)
+
 [BIOCHEMISTRY](
